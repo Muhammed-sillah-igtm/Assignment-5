@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Program Enrollment</title>
+
+   
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Fitness Program Enrollment</h1>
+    <p>Join our professional fitness programs designed for all levels.</p>
+</header>
+
+<figure>
+    <img src="images/Capture.JPG" alt="People training in a fitness program">
+
+</figure>
+
+<form action="#" method="post">
+
+<section>
+    <h2>Personal Information</h2>
+
+    <label>First Name
+        <input type="text" name="firstName" placeholder="Enter first name" required>
+    </label>
+
+    <label>Last Name
+        <input type="text" name="lastName" placeholder="Enter last name" required>
+    </label>
+
+    <label>Email
+        <input type="email" name="email" placeholder="example@email.com" autocomplete="email" required>
+    </label>
+
+    <label>Date of Birth
+        <input type="date" name="dob" required>
+    </label>
+</section>
+
+<section>
+    <h2>Address Information</h2>
+
+    <label>Street Address
+        <input type="text" name="street" placeholder="123 Main St" required>
+    </label>
+
+    <label>City
+        <input type="text" name="city" placeholder="Enter city" required>
+    </label>
+
+    <label>Province
+        <select name="province" required>
+            <option value="">Select Province</option>
+            <option>Ontario</option>
+            <option>Quebec</option>
+            <option>British Columbia</option>
+            <option>Alberta</option>
+            <option>Manitoba</option>
+            <option>Nova Scotia</option>
+        </select>
+    </label>
+
+    <label>Postal Code
+        <input type="text" name="postal" placeholder="A1A 1A1" required>
+    </label>
+
+    <label>Phone Number
+        <input type="tel" name="phone" placeholder="123-456-7890" required>
+    </label>
+</section>
+
+<section>
+    <h2>Enrollment Information</h2>
+
+    <fieldset>
+        <legend>Class Type</legend>
+        <label><input type="radio" name="class" value="evening" required> Evening</label>
+        <label><input type="radio" name="class" value="weekend"> Weekend</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Membership Type</legend>
+        <label><input type="radio" name="membership" value="monthly" required> Monthly Membership</label>
+        <label><input type="radio" name="membership" value="annual"> Annual Membership</label>
+        <label><input type="radio" name="membership" value="dropin"> Drop-In Pass</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Program Selection</legend>
+        <label><input type="radio" name="program" value="AFL101" required> Yoga Basics - AFL 101</label>
+        <label><input type="radio" name="program" value="AFL205"> Strength Training - AFL 205</label>
+        <label><input type="radio" name="program" value="AFL310"> Cardio Blast - AFL 310</label>
+        <label><input type="radio" name="program" value="AFL225"> Pilates Core - AFL 225</label>
+        <label><input type="radio" name="program" value="AFL150"> CrossFit Intro - AFL 150</label>
+        <label><input type="radio" name="program" value="AFL400"> HIIT Advanced - AFL 400</label>
+    </fieldset>
+</section>
+
+<button type="submit">Submit Enrollment</button>
+
+</form>
+
+<footer>
+    <p>&copy; 2026 Fitness Program. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
